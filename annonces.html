@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assovie</title>
+  <link rel="stylesheet" href="src/css/output.css" />
+  <link rel="stylesheet" href="src/css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="icon" type="image/png" href="src/assets/images/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@latest/dist/css/phosphor.css" />
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+
+<body>
+
+  <header class="fixed w-full top-0 z-50 bg-white border-b border-green-100 shadow-sm">
+    <div class="container mx-auto px-4 md:px-8">
+      <div class="flex justify-between items-center h-24">
+
+        <a href="index.html">
+
+          <div class="flex-1 flex justify-start">
+            <img src="src/assets/images/logo.png" alt="Assovie Logo" class="h-16 md:h-20 w-auto object-contain">
+          </div>
+
+        </a>
+
+        <nav id="main-nav" class="hidden lg:flex flex-[2] justify-center items-center space-x-8">
+          <a href="index.html"
+            class="nav-item relative text-[#0A1F4D] hover:text-[#12842D] transition-all duration-300 font-semibold text-[16px] py-1 after:content-[''] after:absolute after:bottom-[-5px] after:left-0 after:w-0 after:h-[3px] after:bg-[#12842D] after:transition-all after:duration-300 hover:after:w-full">Accueil</a>
+          <a href="a-propos.html"
+            class="nav-item relative text-[#0A1F4D] hover:text-[#12842D] transition-all duration-300 font-semibold text-[16px] py-1 after:content-[''] after:absolute after:bottom-[-5px] after:left-0 after:w-0 after:h-[3px] after:bg-[#12842D] after:transition-all after:duration-300 hover:after:w-full">A
+            propos</a>
+          <a href="campagnes.html"
+            class="nav-item relative text-[#0A1F4D] hover:text-[#12842D] transition-all duration-300 font-semibold text-[16px] py-1 after:content-[''] after:absolute after:bottom-[-5px] after:left-0 after:w-0 after:h-[3px] after:bg-[#12842D] after:transition-all after:duration-300 hover:after:w-full">Campagnes</a>
+          <a href="galerie.html"
+            class="nav-item relative text-[#0A1F4D] hover:text-[#12842D] transition-all duration-300 font-semibold text-[16px] py-1 after:content-[''] after:absolute after:bottom-[-5px] after:left-0 after:w-0 after:h-[3px] after:bg-[#12842D] after:transition-all after:duration-300 hover:after:w-full">Galerie</a>
+          <a href="evenements.html"
+            class="nav-item relative text-[#0A1F4D] hover:text-[#12842D] transition-all duration-300 font-semibold text-[16px] py-1 after:content-[''] after:absolute after:bottom-[-5px] after:left-0 after:w-0 after:h-[3px] after:bg-[#12842D] after:transition-all after:duration-300 hover:after:w-full">Evènements</a>
+          <a href="annonces.html"
+            class="nav-item relative text-[#0A1F4D] hover:text-[#12842D] transition-all duration-300 font-semibold text-[16px] py-1 after:content-[''] after:absolute after:bottom-[-5px] after:left-0 after:w-0 after:h-[3px] after:bg-[#12842D] after:transition-all after:duration-300 hover:after:w-full">Annonces</a>
+        </nav>
+
+        <div class="hidden lg:flex flex-1 justify-end">
+          <a href="contact.html"
+            class="bg-[#12842D] text-white px-8 py-3 rounded-xl hover:bg-[#0A1F4D] transition-all duration-500 font-bold shadow-md transform hover:-translate-y-1">
+            Nous contacter
+          </a>
+        </div>
+
+        <div class="lg:hidden">
+          <button id="burger-menu" class="text-[#0A1F4D] p-2 focus:outline-none">
+            <svg id="burger-icon" xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+            </svg>
+            <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 hidden" fill="none"
+              viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="mobile-menu"
+      class="hidden lg:hidden bg-white border-l border-gray-100 shadow-xl fixed top-0 right-0 h-screen w-64 transition-all duration-300 transform translate-x-full z-40">
+      <div class="flex justify-end p-4">
+        <button id="mobile-menu-close" class="text-[#0A1F4D] p-2 focus:outline-none" aria-label="Fermer le menu mobile">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="flex flex-col p-6 space-y-4 text-center font-semibold text-[#0A1F4D] mt-4">
+        <a href="index.html"
+          class="mobile-nav-item hover:text-[#12842D] py-2 border-b border-gray-50 transition-colors">Accueil</a>
+        <a href="a-propos.html"
+          class="mobile-nav-item hover:text-[#12842D] py-2 border-b border-gray-50 transition-colors">A
+          propos</a>
+        <a href="campagnes.html"
+          class="mobile-nav-item hover:text-[#12842D] py-2 border-b border-gray-50 transition-colors">Campagnes</a>
+        <a href="galerie.html"
+          class="mobile-nav-item hover:text-[#12842D] py-2 border-b border-gray-50 transition-colors">Galerie</a>
+        <a href="evenements.html"
+          class="mobile-nav-item hover:text-[#12842D] py-2 border-b border-gray-50 transition-colors">Evènements</a>
+        <a href="annonces.html"
+          class="mobile-nav-item hover:text-[#12842D] py-2 border-b border-gray-50 transition-colors">Annonces</a>
+        <a href="contact.html" class="bg-[#12842D] text-white py-4 rounded-xl font-bold">Nous contacter</a>
+      </div>
+    </div>
+
+    <div id="menu-overlay"
+      class="hidden lg:hidden fixed inset-0 bg-black/20 backdrop-blur z-30 transition-opacity duration-300"></div>
+  </header>
+
+  
+    <section class="relative h-[300px] md:h-[400px] flex items-center justify-center">
+
+        <div class="absolute inset-0 bg-gradient-to-r from-[#166534] via-[#12842D] to-[#0A1A43] z-0">
+            <img src="src/assets/images/Vector-1.png" alt=""
+                class="absolute -bottom-12 -left-10 w-64 md:w-96 opacity-60  z-20 pointer-events-none">
+        </div>
+
+        <div class="relative z-10 text-center px-6">
+            <h2 class="text-4xl md:text-6xl font-black text-white tracking-tight animate-fade-up">
+                Annonces
+            </h2>
+        </div>
+    </section>
+
+
+
+
+
+    <section class="py-16 bg-white">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <div class="inline-flex items-center justify-center rounded-full bg-[#F0FDF4] text-[#166534] px-4 py-2 mb-6">
+          <span class="text-sm font-semibold">Info</span>
+        </div>
+        <h3 class="text-3xl md:text-4xl font-black text-[#0A1F4D] mb-4">Pas d’annonces pour le moment</h3>
+        <p class="text-base md:text-lg text-gray-600 leading-relaxed">Nous actualisons cette page dès que de nouvelles annonces sont disponibles.</p>
+      </div>
+    </section>
+
+  <section class="py-4 md:py-6 bg-[#F3F4F6] relative">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      <div class="flex flex-col lg:flex-row gap-12 lg:items-start">
+
+        <div class="w-full lg:w-1/2">
+          <h2 class="text-4xl md:text-6xl mt-10 font-bold text-[#166534] mb-6">
+            Nous soutenir
+          </h2>
+          <h3 class="text-2xl md:text-3xl font-bold text-[#0A1A43] mb-8 leading-tight">
+            Donner un coup de main à un peuple dans le besoin.
+          </h3>
+
+          <div class="space-y-6 text-lg text-gray-700">
+            <p class="font-medium">Vous avez des préoccupations ?</p>
+            <p>Contactez-nous via le formulaire ou</p>
+            <p class="flex items-center gap-3 font-bold text-[#0A1A43]">
+              Appelez-nous au :
+              <a href="tel:+2290165006505" class="text-[#166534] hover:underline">+229 01 65 05 00 95</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="w-full mt-25 lg:w-1/2 relative z-20">
+          <div
+            class="bg-white p-8 md:p-10 rounded-[2.5rem] shadow-[0_20px_50px_rgba(0,0,0,0.1)] border border-gray-100 lg:-mb-32">
+            <form id="whatsappForm" class="space-y-6">
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-2">
+                  <label class="block text-[#0A1A43] font-bold text-sm">Nom</label>
+                  <input type="text" id="nom" placeholder="DAMI" required
+                    class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#166534] focus:ring-1 focus:ring-[#166534] outline-none transition-all placeholder:text-gray-300">
+                </div>
+                <div class="space-y-2">
+                  <label class="block text-[#0A1A43] font-bold text-sm">Prénom</label>
+                  <input type="text" id="prenom" placeholder="Jacques" required
+                    class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#166534] focus:ring-1 focus:ring-[#166534] outline-none transition-all placeholder:text-gray-300">
+                </div>
+              </div>
+
+              <div class="space-y-2">
+                <label class="block text-[#0A1A43] font-bold text-sm">Email</label>
+                <input type="email" id="email" placeholder="jacquesdami@gmail.com" required
+                  class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#166534] focus:ring-1 focus:ring-[#166534] outline-none transition-all placeholder:text-gray-300">
+              </div>
+
+              <div class="space-y-2">
+                <label class="block text-[#0A1A43] font-bold text-sm">Objet</label>
+                <input type="text" id="objet" placeholder="Objet de votre message" required
+                  class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#166534] focus:ring-1 focus:ring-[#166534] outline-none transition-all placeholder:text-gray-300">
+              </div>
+
+              <div class="space-y-2">
+                <label class="block text-[#0A1A43] font-bold text-sm">Message</label>
+                <textarea id="message" rows="4" required
+                  class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#166534] focus:ring-1 focus:ring-[#166534] outline-none transition-all resize-none"></textarea>
+              </div>
+
+              <div class="text-center pt-4">
+                <button type="submit"
+                  class="w-full md:w-auto bg-[#166534] text-white font-bold py-4 px-16 rounded-xl hover:bg-[#114d27] transform active:scale-95 transition-all shadow-lg">
+                  Soumettre
+                </button>
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="h-32 md:h-40 bg-white"></div>
+
+
+
+
+  <footer class="bg-[#0A1A43] text-white pt-20 pb-8">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+
+        <div class="space-y-6">
+          <a href="/" class="inline-block transition-transform hover:scale-105 duration-300">
+            <img src="src/assets/images/logo.png" alt="Assovie" class="h-24 w-auto object-contain">
+          </a>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Assovie se consacre à améliorer les conditions de vie des femmes et des enfants en combattant
+            l'analphabétisme et la précarité.
+          </p>
+          <div class="flex gap-4">
+            <a href="#"
+              class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#166534] transition-colors">
+              <i class="ph ph-facebook-logo"></i>
+            </a>
+            <a href="#"
+              class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#166534] transition-colors">
+              <i class="ph ph-instagram-logo"></i>
+            </a>
+            <a href="#"
+              class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#166534] transition-colors">
+              <i class="ph ph-twitter-logo"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-bold mb-6 border-l-4 border-[#166534] pl-3">Liens rapides</h4>
+          <ul class="space-y-4 text-gray-400">
+            <li><a href="index.html" class="hover:text-white hover:pl-2 transition-all">Accueil</a></li>
+            <li><a href="a-propos.html" class="hover:text-white hover:pl-2 transition-all">À propos</a></li>
+            <li><a href="campagnes.html" class="hover:text-white hover:pl-2 transition-all">Campagnes</a>
+            </li>
+            <li><a href="evenements.html" class="hover:text-white hover:pl-2 transition-all">Annonces</a>
+            </li>
+            <li><a href="annonces.html" class="hover:text-white hover:pl-2 transition-all">Annonces</a>
+            </li>
+            <li><a href="contact.html" class="hover:text-white hover:pl-2 transition-all">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-bold mb-6 border-l-4 border-[#166534] pl-3">Adresse</h4>
+          <ul class="space-y-4 text-gray-400">
+            <li class="flex items-start gap-3">
+              <span class="text-[#fff]"><i class="ph ph-map-pin"></i></span>
+              <span>Quartier Minonkpo, Wologuèdè, Carré 1110, maison feu Edouard ZODÉHOUGAN</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="text-[#fff]"><i class="ph ph-envelope"></i></span>
+              <a href="mailto:contact@assovie.org" class="hover:text-white">contact@assovie.org</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="text-[#fff]"><i class="ph ph-phone"></i></span>
+              <a href="tel:+22965050095" class="hover:text-white">+229 65 05 00 95</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-bold mb-6 border-l-4 border-[#166534] pl-3">Newsletter</h4>
+          <p class="text-gray-400 text-sm mb-6">Inscrivez-vous pour recevoir nos dernières actualités.</p>
+          <form class="space-y-3">
+            <input type="text" placeholder="Nom complet"
+              class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#166534]">
+            <input type="email" placeholder="Votre Email"
+              class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#166534]">
+            <button
+              class="w-full bg-[#166534] hover:bg-[#14532d] text-white font-bold py-3 rounded-lg transition-colors">
+              S'abonner
+            </button>
+          </form>
+        </div>
+
+
+      </div>
+
+      <div class="pt-8 border-t border-white/5 text-center text-gray-500 text-sm">
+        <p>Copyright © 2024 assovie.org - Tous droits réservés</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <script src="src/scripts/script-index.js"></script>
+
+
+
+
+</body>
+
+</html>

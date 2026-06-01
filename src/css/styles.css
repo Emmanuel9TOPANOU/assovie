@@ -1,135 +1,82 @@
-  /* Définition de l'animation de défilement */
-      @keyframes marquee {
-          0% {
-              transform: translateX(0%);
-          }
-          100% {
-              transform: translateX(-50%); /* Défile la moitié de la largeur pour la boucle */
-          }
-      }
+/* Importation de la police Poppins via Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/* --- CONFIGURATION GLOBALE --- */
 
-      /* Classe à appliquer au conteneur des logos pour lancer l'animation */
-      .animate-marquee-css {
-          animation: marquee 60s linear infinite; /* 60s = vitesse lente, linear = pas d'accélération/décélération, infinite = boucle sans fin */
-      }
+html, body {
+    /* Empêche le défilement horizontal indésirable */
+    overflow-x: hidden; 
+    /* Force la largeur à 100% de l'écran */
+    width: 100%;        
+}
 
-
-
-
-       /* ------------------------------------------- */
-    /* NOUVELLE ANIMATION pour la Navigation Active */
-    /* ------------------------------------------- */
-
-    /* Classe pour le lien actif */
-    .active-link {
-        color: #079402; /* Couleur de texte grise/noire (simule le texte non-souligné de l'image) */
-        position: relative; /* Nécessaire pour positionner le soulignement */
-    }
-
-    /* Crée le soulignement après le lien actif */
-    .active-link::after {
-        content: ''; /* Contenu vide requis pour ::after */
-        position: absolute;
-        bottom: -5px; /* Positionne la ligne sous le texte */
-        left: 0;
-        width: 100%; /* La ligne couvre toute la largeur du lien */
-        height: 3px; /* Épaisseur de la ligne */
-        background-color: #048615; /* Couleur du soulignement (simule le vert-jaune de votre image) */
-        /* Animation d'apparition : la ligne se "dessine" de la gauche vers la droite */
-        transform: scaleX(1);
-        transform-origin: bottom left;
-        transition: transform 0.3s ease-out; /* Douceur de l'animation */
-    }
-
-   
+body.aos-animate {
+    /* Sécurité supplémentaire pour les animations AOS */
+    overflow-x: hidden !important; 
+}
 
 
 
-            /* Définitions des polices personnalisées */
 
-        .font-lora {
-            font-family: 'Lora', Georgia, 'Times New Roman', Times, serif;
+/* Application de la police Poppins à tout le texte */
+body, h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
         }
 
-        .font-montserrat {
-            font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
         }
 
+        @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
 
+.animate-fade {
+    animation: fadeIn 1.5s ease-in-out forwards;
+}
+  
+@keyframes bounce-slow {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  .animate-bounce-slow {
+    animation: bounce-slow 4s ease-in-out infinite;
+  }
+      
+#campaign-section .group {
+    box-shadow: none !important;
+}
 
-              /* ------------------------------------------- */
-        /* NOUVELLES ANIMATIONS POUR LA SECTION HÉRO */
-        /* ------------------------------------------- */
+#campaign-section .group:hover p,
+#campaign-section .group:hover span {
+    color: #12842D !important;
+}
 
-        /* 1. Zoom Lent sur l'image (Slow Zoom) */
-        @keyframes slowZoom {
-            0% {
-                transform: scale(1); /* Taille normale au début */
-            }
-            100% {
-                transform: scale(1.1); /* Zoom de 10% à la fin */
-            }
-        }
+#campaign-section .campaign-pagination {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
 
-        .animate-slow-zoom {
-            animation: slowZoom 30s ease-out forwards; /* 30 secondes pour un zoom très lent et subtil */
-        }
+/* Centre le menu principal entre le logo et le bouton de contact */
+header > .container > div {
+    position: relative;
+}
 
-        /* 2. Apparition en fondu et glissant vers le haut (Fade Up) */
-        @keyframes fadeUp {
-            0% {
-                opacity: 0;
-                transform: translateY(20px); /* Commence 20px plus bas */
-            }
-            100% {
-                opacity: 1;
-                transform: translateY(0); /* Finit à sa position normale */
-            }
-        }
+header #main-nav {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    height: 100%;
+    z-index: 1;
+}
 
-        .animate-fadeUp {
-            animation: fadeUp 1s ease-out forwards; /* Dure 1 seconde, reste à la fin */
-        }
-
-        /* 3. Apparition avec délai (Fade Up Delay) */
-        .animate-fadeUp-delay {
-            /* Utilise la même animation, mais avec un délai de 0.5s */
-            animation: fadeUp 1s ease-out forwards;
-            animation-delay: 0.5s; 
-        }
-        
-
-
-
-
-        
-             /* ------------------------------------------- */
-    /* NOUVELLES ANIMATIONS POUR LA SECTION STATS */
-    /* ------------------------------------------- */
-
-    /* Keyframes pour l'apparition progressive */
-    @keyframes fadeIn {
-        0% { opacity: 0; }
-        100% { opacity: 1; }
-    }
-
-    /* Classe de base pour l'apparition */
-    .animate-fade-in {
-        animation: fadeIn 0.8s ease-out forwards;
-    }
-
-    /* Classe d'apparition avec délai (utilise les mêmes keyframes, juste une classe utilitaire) */
-    .animate-fade-in-delay {
-        animation: fadeIn 0.8s ease-out forwards;
-    }
-
-    /* Optionnel: Ajoutez une petite marge sous chaque bloc pour l'alignement sans le séparateur */
-    .flex-col > .flex-col:not(:last-child) {
-        margin-bottom: 1rem; /* Marge entre les blocs en mode mobile */
-    }
-
-    @media (min-width: 768px) {
-        .flex-col > .flex-col:not(:last-child) {
-            margin-bottom: 0; /* Pas de marge en mode desktop */
-        }
-    }
+header #main-nav a {
+    align-self: center;
+}

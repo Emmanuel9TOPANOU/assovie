@@ -2,690 +2,696 @@
 <html lang="fr">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title> Institut pour le Progès Social IPS</title>
-    <link rel="stylesheet" href="src/css/output.css" />
-    <link rel="stylesheet" href="src/css/styles.css">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acavo</title>
+  <link rel="stylesheet" href="src/css/output.css" />
+  <link rel="stylesheet" href="src/css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="icon" type="image/png" href="src/assets/images/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@latest/dist/css/phosphor.css" />
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
 </head>
 
+
 <body>
-    <!-- En tete de ma page -->
-    <header id="blurHeader"
-        class="flex items-center justify-between p-4 fixed top-0 w-full z-50 transition-all duration-300 bg-gray-50 border-b border-gray-200">
-        <div class="logo flex items-center">
-            <a href="index.html"><img src="src/assets/images/logo.png" alt="Logo IPS" class="h-18 w-auto" /></a>
-        </div>
 
-        <!-- Hamburger (mobile) -->
-        <button id="menuBtn" class="md:hidden flex flex-col space-y-1 focus:outline-none">
-            <span class="block w-6 h-0.5 bg-black"></span>
-            <span class="block w-6 h-0.5 bg-black"></span>
-            <span class="block w-6 h-0.5 bg-black"></span>
-        </button>
+  <header class="fixed w-full top-0 z-50 bg-white border-b border-green-100 shadow-sm">
+    <div class="container mx-auto px-4 md:px-8">
+      <div class="flex justify-between items-center h-24">
 
-        <!-- Navigation -->
-        <nav id="navMenu"
-            class="hidden md:flex items-center gap-8 md:gap-15 absolute md:static top-20 left-0 w-full md:w-auto bg-gray-50 md:bg-transparent flex-col md:flex-row md:space-y-0 space-y-6 py-6 md:py-0 shadow-md md:shadow-none">
-            <ul class="flex flex-col md:flex-row items-center gap-6 md:gap-8 text-black font-semibold">
-                <li><a href="index.html" class="font-lora active-link hover:text-lime-700">Accueil</a></li>
-                <li><a href="a-propos.html" class="font-lora hover:text-lime-700">A Propos</a></li>
-                <li><a href="nos-projets.html" class="font-lora hover:text-lime-700">Nos Projets</a></li>
-                <li><a href="blog.html" class="font-lora hover:text-lime-700">Blog</a></li>
-                <li><a href="contact.html" class=" font-lora hover:text-lime-700">Contact</a></li>
-            </ul>
+        <a href="index.html">
 
-            <button
-                class="bg-lime-700 rounded text-white font-bold h-12 px-4 text-lg transition duration-300 font-lora hover:bg-lime-800 hover:scale-105 transform">
-                <a href="faire-un-don.html">Faire un don</a>
-            </button>
+          <div class="flex-1 flex justify-start">
+            <img src="src/assets/images/logo.png" alt="Assovie Logo" class="h-16 md:h-20 w-auto object-contain">
+          </div>
+
+        </a>
+
+        <nav id="main-nav" class="hidden lg:flex flex-[2] justify-center items-center space-x-8">
+          <a href="index.html"
+            class="nav-item relative text-[#0A1F4D] hover:text-[#12842D] transition-all duration-300 font-semibold text-[16px] py-1 after:content-[''] after:absolute after:bottom-[-5px] after:left-0 after:w-0 after:h-[3px] after:bg-[#12842D] after:transition-all after:duration-300 hover:after:w-full">Accueil</a>
+          <a href="a-propos.html"
+            class="nav-item relative text-[#0A1F4D] hover:text-[#12842D] transition-all duration-300 font-semibold text-[16px] py-1 after:content-[''] after:absolute after:bottom-[-5px] after:left-0 after:w-0 after:h-[3px] after:bg-[#12842D] after:transition-all after:duration-300 hover:after:w-full">A
+            propos</a>
+          <a href="campagnes.html"
+            class="nav-item relative text-[#0A1F4D] hover:text-[#12842D] transition-all duration-300 font-semibold text-[16px] py-1 after:content-[''] after:absolute after:bottom-[-5px] after:left-0 after:w-0 after:h-[3px] after:bg-[#12842D] after:transition-all after:duration-300 hover:after:w-full">Campagnes</a>
+          <a href="galerie.html"
+            class="nav-item relative text-[#0A1F4D] hover:text-[#12842D] transition-all duration-300 font-semibold text-[16px] py-1 after:content-[''] after:absolute after:bottom-[-5px] after:left-0 after:w-0 after:h-[3px] after:bg-[#12842D] after:transition-all after:duration-300 hover:after:w-full">Galerie</a>
+          <a href="evenements.html"
+            class="nav-item relative text-[#0A1F4D] hover:text-[#12842D] transition-all duration-300 font-semibold text-[16px] py-1 after:content-[''] after:absolute after:bottom-[-5px] after:left-0 after:w-0 after:h-[3px] after:bg-[#12842D] after:transition-all after:duration-300 hover:after:w-full">Evènements</a>
+          <a href="annonces.html"
+            class="nav-item relative text-[#0A1F4D] hover:text-[#12842D] transition-all duration-300 font-semibold text-[16px] py-1 after:content-[''] after:absolute after:bottom-[-5px] after:left-0 after:w-0 after:h-[3px] after:bg-[#12842D] after:transition-all after:duration-300 hover:after:w-full">Annonces</a>
         </nav>
-    </header>
 
-    <main class="mt-24">
-
-        <!-- Héro Section -->
-        <div class="relative w-full h-[500px] overflow-hidden">
-            <!-- Image avec zoom lent -->
-            <img class="w-full h-full object-cover animate-slow-zoom" src="src/assets/images/IMG_IPS_01.jpg"
-                alt="Enseignante lisant avec des élèves" />
-
-            <!-- Overlay + contenu -->
-            <div class="absolute inset-0 flex items-center justify-center p-4">
-                <div class="bg-black/30 p-8 text-center max-w-5xl rounded-md mt-10">
-                    <!-- Titre animé -->
-                    <h1
-                        class="text-4xl md:text-4xl font-Montserrat font-extrabold text-white mb-4 leading-tight opacity-0 animate-fadeUp">
-                        Favoriser l'éducation pour un avenir meilleur
-                    </h1>
-
-                    <!-- Paragraphe avec délai -->
-                    <p class="text-lg text-white opacity-0 animate-fadeUp-delay">
-                        Nous œuvrons pour un accès équitable à l’éducation, levier essentiel du progrès social durable.
-                    </p>
-                </div>
-            </div>
+        <div class="hidden lg:flex flex-1 justify-end">
+          <a href="contact.html"
+            class="bg-[#12842D] text-white px-8 py-3 rounded-xl hover:bg-[#0A1F4D] transition-all duration-500 font-bold shadow-md transform hover:-translate-y-1">
+            Nous contacter
+          </a>
         </div>
 
-        <!-- Qui sommes-nous ? -->
-        <section class="py-16 md:py-24 bg-white">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-
-                    <div class="order-2 lg:order-1">
-
-                        <h2 class="text-4xl md:text-5xl font-Montserrat font-semibold text-black mb-6">
-                            Qui sommes-nous ?
-                        </h2>
-
-                        <p class="text-base text-black leading-relaxed mb-8">
-                            L’Institut pour le Progrès Social (IPS) est une association citoyenne engagée dans le
-                            développement communautaire, avec une attention particulière portée à l’éducation et à la
-                            jeunesse. Né de la volonté de structurer des initiatives locales, l’IPS a mené des actions
-                            concrètes comme la publication d’ouvrages éducatifs et la dotation de matériels sportifs aux
-                            écoles et universités, renforçant ainsi son ancrage dans la promotion de l’épanouissement des
-                            jeunes. <br><br>
-                            Au fil des années, l’IPS a élargi son champ d’action pour répondre à des enjeux plus globaux
-                            tels que l’équité, l’inclusion et la cohésion sociale. En réunissant parents, enseignants,
-                            autorités locales et forces de sécurité, l’Institut a mis en place une démarche participative et
-                            structurée. Son ambition : placer la jeunesse au centre d’un progrès social durable, en
-                            construisant des solutions adaptées et en mobilisant l’ensemble des acteurs de la communauté.
-                            
-                        </p>
-
-                        <a href="a-propos.html" class="inline-block py-3 px-8 text-lg font-semibold font-lora rounded-lg 
-                                    bg-lime-700 text-white 
-                                    hover:bg-lime-600 transition duration-300 shadow-md">
-                            En savoir plus
-                        </a>
-                    </div>
-
-                    <div class="order-1 lg:order-2 h-96 md:h-[500px] w-full rounded-xl overflow-hidden shadow-2xl">
-                        <img class="w-full h-full object-cover" src="src/assets/images/IMG_IPS_02.jpg"
-                            alt="Deux enfants souriants" />
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Chiffres clés -->
-        <section class="relative py-16 md:py-24 bg-cover bg-center"
-            style="background-image: url('src/assets/images/IMG_IPS_16.jpg');">
-            <div class="absolute inset-0 bg-gray-900/70"></div>
-
-            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-
-                <h2 class="text-3xl md:text-4xl font-semibold text-white mb-12 max-w-4xl mx-auto leading-snug">
-                    Ensemble, nous avons impulsé <span class="text-amber-400">200</span> Transformations dans les
-                    Communautés.
-                </h2>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-
-                    <div
-                        class="bg-white/10 p-6 rounded-xl shadow-2xl backdrop-blur-sm transition duration-300 hover:bg-black/70">
-                        <div class="text-4xl mb-4 mx-auto w-fit text-amber-500">
-                            <svg class="w-10 h-10 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M12 6.253v13m0-13C10.832 5.477 9.207 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.793 18 7.5 18s3.332.477 4.5 1.247m0-13C13.168 5.477 14.793 5 16.5 5s3.332.477 4.5 1.253v13C19.832 18.477 18.207 18 16.5 18s-3.332.477-4.5 1.247V6.253M12 6.253v13">
-                                </path>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M19.5 5s-2.028-1-3.5-1-3.5 1-3.5 1v13.747C13.168 18.477 14.793 18 16.5 18s3.332.477 4.5 1.247V6.253M12 6.253v13">
-                                </path>
-                            </svg>
-                        </div>
-
-                        <h3 class="text-xl font-semibold text-white mb-4">Action Éducative</h3>
-                        <div class="w-1/3 h-1 bg-lime-500 mx-auto mb-2"></div>
-                        <p class="text-3xl font-bold text-white">1253 +</p>
-                    </div>
-
-                    <div
-                        class="bg-white/10 p-6 rounded-xl shadow-2xl backdrop-blur-sm transition duration-300 hover:bg-black/70">
-                        <div class="text-4xl mb-4 mx-auto w-fit text-amber-500">
-                            <svg class="w-10 h-10 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M12 6.253v13m0-13C10.832 5.477 9.207 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.793 18 7.5 18s3.332.477 4.5 1.247m0-13C13.168 5.477 14.793 5 16.5 5s3.332.477 4.5 1.253v13C19.832 18.477 18.207 18 16.5 18s-3.332.477-4.5 1.247V6.253M12 6.253v13">
-                                </path>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M19.5 5s-2.028-1-3.5-1-3.5 1-3.5 1v13.747C13.168 18.477 14.793 18 16.5 18s3.332.477 4.5 1.247V6.253M12 6.253v13">
-                                </path>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-semibold text-white mb-4">Action Éducative</h3>
-                        <div class="w-1/3 h-1 bg-lime-500 mx-auto mb-2"></div>
-                        <p class="text-3xl font-bold text-white">2845 +</p>
-                    </div>
-
-                    <div
-                        class="bg-white/10 p-6 rounded-xl shadow-2xl backdrop-blur-sm transition duration-300 hover:bg-black/70">
-                        <div class="text-4xl mb-4 mx-auto w-fit text-amber-500">
-                            <svg class="w-10 h-10 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M12 6.253v13m0-13C10.832 5.477 9.207 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.793 18 7.5 18s3.332.477 4.5 1.247m0-13C13.168 5.477 14.793 5 16.5 5s3.332.477 4.5 1.253v13C19.832 18.477 18.207 18 16.5 18s-3.332.477-4.5 1.247V6.253M12 6.253v13">
-                                </path>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M19.5 5s-2.028-1-3.5-1-3.5 1-3.5 1v13.747C13.168 18.477 14.793 18 16.5 18s3.332.477 4.5 1.247V6.253M12 6.253v13">
-                                </path>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-semibold text-white mb-4">Action Éducative</h3>
-                        <div class="w-1/3 h-1 bg-lime-500 mx-auto mb-2"></div>
-                        <p class="text-3xl font-bold text-white">3587 +</p>
-                    </div>
-
-                    <div
-                        class="bg-white/10 p-6 rounded-xl shadow-2xl backdrop-blur-sm transition duration-300 hover:bg-black/70">
-                        <div class="text-4xl mb-4 mx-auto w-fit text-amber-500">
-                            <svg class="w-10 h-10 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M12 6.253v13m0-13C10.832 5.477 9.207 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.793 18 7.5 18s3.332.477 4.5 1.247m0-13C13.168 5.477 14.793 5 16.5 5s3.332.477 4.5 1.253v13C19.832 18.477 18.207 18 16.5 18s-3.332.477-4.5 1.247V6.253M12 6.253v13">
-                                </path>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M19.5 5s-2.028-1-3.5-1-3.5 1-3.5 1v13.747C13.168 18.477 14.793 18 16.5 18s3.332.477 4.5 1.247V6.253M12 6.253v13">
-                                </path>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-semibold text-white mb-4">Action Éducative</h3>
-                        <div class="w-1/3 h-1 bg-lime-500 mx-auto mb-2"></div>
-                        <p class="text-3xl font-bold text-white">1253 +</p>
-                    </div>
-
-                </div>
-
-            </div>
-        </section>
-
-        <!-- intervention -->
-        <section class="py-16 md:py-24 bg-white">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-
-                <h2 class="text-4xl md:text-4xl font-Montsserat font-semibold text-amber-500 mb-4 
-                    opacity-0 animate-fadeUp" style="animation-delay: 0.1s; animation-fill-mode: forwards;">
-                    Domaines d'intervention
-                </h2>
-
-                <p class="text-xl text-black max-w-4xl mx-auto mb-10 md:mb-12 leading-relaxed
-                    opacity-0 animate-fadeUp-delay" style="animation-delay: 0.3s; animation-fill-mode: forwards;">
-                    Nous croyons fermement que chaque enfant mérite un environnement sain,
-                    sécurisé et respectueux des droits de l'homme pour s'épanouir.
-                    C'est pourquoi nous intervenons dans plusieurs domaines clés qui touchent directement la vie des
-                    enfants.
-                </p>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <div class="relative w-full h-80 rounded-lg shadow-xl overflow-hidden group 
-                            opacity-0 animate-fadeUp-delay" style="animation-delay: 0.6s; animation-fill-mode: forwards;">
-                        <img class="w-full h-full object-cover transform transition-transform duration-500 ease-in-out group-hover:scale-110 z-0"
-                            src="src/assets/images/IMG_IPS_14.jpg" alt="Groupe d'enfants souriants" />
-                        <div class="absolute inset-0 bg-black/50 z-10"></div>
-                        <div class="absolute inset-0 flex flex-col justify-end p-6 text-left z-20">
-                            <h3 class="text-3xl font-bold text-white mb-1">Éducation</h3>
-                            <p class="text-base font-medium text-white/90">
-                                Droits des enfants à une éducation de qualité
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="relative w-full h-80 rounded-lg shadow-xl overflow-hidden group 
-                            opacity-0 animate-fadeUp-delay" style="animation-delay: 0.8s; animation-fill-mode: forwards;">
-                        <img class="w-full h-full object-cover transform transition-transform duration-500 ease-in-out group-hover:scale-110 z-0"
-                            src="src/assets/images/IMG_IPS_14.jpg" alt="Enfants au soin médical" />
-                        <div class="absolute inset-0 bg-black/50 z-10"></div>
-                        <div class="absolute inset-0 flex flex-col justify-end p-6 text-left z-20">
-                            <h3 class="text-3xl font-bold text-white mb-1">Santé</h3>
-                            <p class="text-base font-medium text-white/90">
-                                Accès aux soins et bien-être des enfants
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="relative w-full h-80 rounded-lg shadow-xl overflow-hidden group 
-                            opacity-0 animate-fadeUp-delay" style="animation-delay: 1.0s; animation-fill-mode: forwards;">
-                        <img class="w-full h-full object-cover transform transition-transform duration-500 ease-in-out group-hover:scale-110 z-0"
-                            src="src/assets/images/IMG_IPS_14.jpg" alt="Enfants jouant" />
-                        <div class="absolute inset-0 bg-black/50 z-10"></div>
-                        <div class="absolute inset-0 flex flex-col justify-end p-6 text-left z-20">
-                            <h3 class="text-3xl font-bold text-white mb-1">Protection</h3>
-                            <p class="text-base font-medium text-white/90">
-                                Lutte contre les abus et la maltraitance
-                            </p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!--Localisation -->
-        <div class="max-w-7xl mx-auto">
-            <section class="flex flex-col md:flex-row w-full min-h-[400px]">
-
-                <div class="relative w-full md:w-1/2 p-8 md:p-16 flex flex-col justify-center bg-cover bg-center"
-                    style="background-image: url('src/assets/images/IMG_IPS_15.jpg');">
-
-                    <h2 class="text-4xl md:text-6xl font-semibold font-Montserrat text-white mb-6 leading-tight">
-                        Zone <br> d'intervention
-                    </h2>
-
-                    <p class="text-lg text-white mb-8 max-w-md">
-                        La zone d'intervention de l'IPS couvre les
-                        communautés frontalières entre le Bénin et le Nigéria
-                        , ciblant les arrondissements d'Ahoyéyé (Pobè)et d'Idigny (Kétou)
-                        . Nos actions visent à déconstruire les stéréotypes et à soutenir
-                        l'épanouissement des populations locales.
-                    </p>
-
-                    <button class="hover:bg-amber-600 text-white font-bold py-4 px-8 rounded-lg shadow-lg 
-                bg-amber-500 transition duration-300 w-fit 
-                transform hover:scale-105">
-                        Découvrir
-                    </button>
-                </div>
-
-                <div class="w-full md:w-1/2 min-h-[400px]">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1013553.
-                    5315642162!2d1.941772426415608!3d7.103561653232715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.
-                    1!3m3!1m2!1s0x103ad74887b3e3b5%3A0x4ce7cdd9d1b47302!
-                    2sPlateau!5e0!3m2!1sfr!2sbj!4v1759315841922!5m2!1sfr!2sbj" width="100%" height="100%" frameborder="0"
-                        style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-                        class="w-full h-full"></iframe>
-                </div>
-
-            </section>
+        <div class="lg:hidden">
+          <button id="burger-menu" class="text-[#0A1F4D] p-2 focus:outline-none">
+            <svg id="burger-icon" xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+            </svg>
+            <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 hidden" fill="none"
+              viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
         </div>
-        </section>
+      </div>
+    </div>
+    <div id="mobile-menu"
+      class="hidden lg:hidden bg-white border-l border-gray-100 shadow-xl fixed top-0 right-0 h-screen w-64 transition-all duration-300 transform translate-x-full z-40">
+      <div class="flex justify-end p-4">
+        <button id="mobile-menu-close" class="text-[#0A1F4D] p-2 focus:outline-none" aria-label="Fermer le menu mobile">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="flex flex-col p-6 space-y-4 text-center font-semibold text-[#0A1F4D] mt-4">
+        <a href="index.html"
+          class="mobile-nav-item hover:text-[#12842D] py-2 border-b border-gray-50 transition-colors">Accueil</a>
+        <a href="a-propos.html"
+          class="mobile-nav-item hover:text-[#12842D] py-2 border-b border-gray-50 transition-colors">A propos</a>
+        <a href="campagnes.html"
+          class="mobile-nav-item hover:text-[#12842D] py-2 border-b border-gray-50 transition-colors">Campagnes</a>
+        <a href="galerie.html"
+          class="mobile-nav-item hover:text-[#12842D] py-2 border-b border-gray-50 transition-colors">Galerie</a>
+        <a href="evenements.html"
+          class="mobile-nav-item hover:text-[#12842D] py-2 border-b border-gray-50 transition-colors">Evènements</a>
+        <a href="annonces.html"
+          class="mobile-nav-item hover:text-[#12842D] py-2 border-b border-gray-50 transition-colors">Annonces</a>
+        <a href="contact.html" class="bg-[#12842D] text-white py-4 rounded-xl font-bold">Nous contacter</a>
+      </div>
+    </div>
 
-        <!-- Actualités-->
-        <section class="py-12 md:py-20 bg-white">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-10 md:mb-16">
+    <div id="menu-overlay"
+      class="hidden lg:hidden fixed inset-0 bg-black/20 backdrop-blur z-30 transition-opacity duration-300"></div>
+  </header>
 
-                <h2 class="text-4xl md:text-5xl font-montserat font-semibold text-green-950 opacity-0 animate-fadeUp"
-                    style="animation-delay: 0.1s; animation-fill-mode: forwards;">
-                    Nos Actualités
-                </h2>
+
+  <section class="relative h-screen flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img src="src/assets/images/img1.png" alt="Enfants Assovie" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-b from-[#12842D]/80 to-[#0A1F4D]/90"></div>
+    </div>
+
+    <div class="relative z-10 container mx-auto px-6 text-center text-white max-w-7xl">
+      <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight animate-fade">
+        Nous aidons les enfants vulnérables à retrouver le chemin de l'école
+      </h1>
+      <p class="text-lg md:text-xl mb-10 opacity-90 leading-relaxed">
+        Grâce à nos structures d’accueil, à notre suivi pédagogique et à nos dons de kit scolaire,
+        nous permettons à des centaines d’enfants en situation d’indigence de reprendre leurs études
+        et d’espérer un avenir meilleur.
+      </p>
+      <a href="contact.html"
+        class="inline-block bg-[#12842D] border-2 border-[#12842D] text-white px-10 py-4 rounded-lg text-lg font-bold hover:bg-transparent hover:text-white transition-all duration-300">
+        Nous contacter
+      </a>
+    </div>
+  </section>
+
+  <section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-5xl font-bold text-green-700 mb-4">
+          Nos domaines d’interventions
+        </h2>
+        <p class="text-blue-900 font-medium text-lg">
+          Nos actions aux soutiens des enfants
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 justify-items-center">
+
+        <div class="relative flex flex-col items-center w-full max-w-sm pt-12">
+          <div class="absolute top-0 z-10 w-40 h-40 border-2 border-green-600 overflow-hidden">
+            <img src="src/assets/images/img4.jpg" alt="Appui" class="w-full h-full object-cover">
+          </div>
+          <div class="bg-blue-950 text-white pt-32 pb-10 px-6 rounded-2xl shadow-xl text-center w-full">
+            <h3 class="text-xl font-bold mb-4">Appui à la scolarisation</h3>
+            <p class="text-sm text-gray-300">Don de kits, suivi scolaire et pédagogique</p>
+          </div>
+        </div>
+
+        <div class="relative flex flex-col items-center w-full max-w-sm pt-12">
+          <div class="absolute top-0 z-10 w-40 h-40 border-2 border-green-600 overflow-hidden">
+            <img src="src/assets/images/img3.jpg" alt="Education" class="w-full h-full object-cover">
+          </div>
+          <div class="bg-blue-950 text-white pt-32 pb-10 px-6 rounded-2xl shadow-xl text-center w-full">
+            <h3 class="text-xl font-bold mb-4">Aide à l’éducation de base</h3>
+            <p class="text-sm text-gray-300">Alphabétisation fondamentale et fonctionnelle.</p>
+          </div>
+        </div>
+
+        <div class="relative flex flex-col items-center w-full max-w-sm pt-12">
+          <div class="absolute top-0 z-10 w-40 h-40 border-2 border-green-600 overflow-hidden">
+            <img src="src/assets/images/img2.jpg" alt="Formation" class="w-full h-full object-cover">
+          </div>
+          <div class="bg-blue-950 text-white pt-32 pb-10 px-6 rounded-2xl shadow-xl text-center w-full">
+            <h3 class="text-xl font-bold mb-4">Formation et insertion pro</h3>
+            <div class="w-16 h-0.5 bg-green-600 mx-auto mb-4"></div>
+            <p class="text-sm text-gray-300">Orientation professionnelle, formation, insertion.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 justify-items-center mt-12 max-w-4xl mx-auto">
+
+        <div class="relative flex flex-col items-center w-full max-w-sm pt-12">
+          <div class="absolute top-0 z-10 w-40 h-40 border-2 border-green-600 overflow-hidden">
+            <img src="src/assets/images/img5.png" alt="Hygiène" class="w-full h-full object-cover">
+          </div>
+          <div class="bg-blue-950 text-white pt-32 pb-10 px-6 rounded-2xl shadow-xl text-center w-full">
+            <h3 class="text-xl font-bold mb-4">Hygiène sanitaire et assainissement environnemental</h3>
+            <p class="text-sm text-gray-300">Sensibilisation sur l’importance de l’hygiène et de la santé.</p>
+          </div>
+        </div>
+
+        <div class="relative flex flex-col items-center w-full max-w-sm pt-12">
+          <div class="absolute top-0 z-10 w-40 h-40 border-2 border-green-600 overflow-hidden">
+            <img src="src/assets/images/img6.png" alt="Psycho" class="w-full h-full object-cover">
+          </div>
+          <div class="bg-blue-950 text-white pt-32 pb-10 px-6 rounded-2xl shadow-xl text-center w-full">
+            <h3 class="text-xl font-bold mb-4">Accompagnement psychosocial</h3>
+            <div class="w-16 h-0.5 bg-green-600 mx-auto mb-4"></div>
+            <p class="text-sm text-gray-300">Assistance sociale, éducative et psychologique.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="relative py-16 md:py-24 bg-gray-50 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex flex-col lg:flex-row items-center">
+
+        <div class="w-full lg:w-5/12 relative z-20 mb-12 lg:mb-0">
+          <div class="relative">
+            <img src="src/assets/images/img7.jpg" alt="Enfant" class="w-full h-auto shadow-2xl rounded-sm">
+
+            <div
+              class="absolute -bottom-6 -left-4 md:-left-10 bg-[#0A1A43] text-white p-6 min-w-[180px] shadow-xl text-center">
+              <span class="block text-2xl font-bold text-green-400">23 ans</span>
+              <span class="block text-lg font-medium">à reprendre la joie</span>
             </div>
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <div class="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm 
-                        transition duration-300 ease-in-out hover:scale-105 relative z-0 hover:z-10
-                        project-card" data-category="santé">
-                        <div class="w-full h-56 bg-gray-200 overflow-hidden">
-                            <img src="src/assets/images/IMG_IPS_09.jpg" alt="Atelier de formation pour parents"
-                                class="w-full h-full object-cover">
-                        </div>
-                        <div class="p-4">
-                            <span
-                                class="inline-block px-3 py-1 text-xs font-semibold tracking-wider text-white bg-[#4B9B00] uppercase mb-3 ">
-                                Santé </span>
-                            <h3
-                                class="text-xl font-bold text-amber-500 mb-2 leading-snug hover:text-[#4B9B00] transition duration-150">
-                                Atelier de formation pour 100 parents à Pobè
-                            </h3>
-                            <p class="text-black text-sm mb-4 h-16 overflow-hidden">
-                                Le cycle intensif de formation à l'éducation civique, mené par FIPS, a non seulement
-                                renforcé
-                                l'engagement parental, mais a aussi créé un front commun dans le village de Pobè pour lutter
-                                contre l'abandon et l'absentéisme...
-                            </p>
-                            <div class="flex items-center justify-between">
-                                <p class="text-xs text-gray-500 font-medium pt-2 border-t border-gray-100">
-                                    Publié le 18 Septembre 2024
-                                </p>
-                                <button
-                                    class="bg-lime-700 rounded text-white text-xs px-2 transition duration-300 font-lora hover:bg-lime-800 hover:scale-105 transform block mt-3">
-                                    <a href="detail-actualite.html">Lire la suite</a>
-                                </button>
-                            </div>
+          </div>
+        </div>
 
-                        </div>
-                    </div>
-                    <div class="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm 
-                        transition duration-300 ease-in-out hover:scale-105 relative z-0 hover:z-10
-                        project-card" data-category="santé">
-                        <div class="w-full h-56 bg-gray-200 overflow-hidden">
-                            <img src="src/assets/images/IMG_IPS_09.jpg" alt="Atelier de formation pour parents"
-                                class="w-full h-full object-cover">
-                        </div>
-                        <div class="p-4">
-                            <span
-                                class="inline-block px-3 py-1 text-xs font-semibold tracking-wider text-white bg-[#4B9B00] uppercase mb-3 ">
-                                Santé </span>
-                            <h3
-                                class="text-xl font-bold text-amber-500 mb-2 leading-snug hover:text-[#4B9B00] transition duration-150">
-                                Atelier de formation pour 100 parents à Pobè
-                            </h3>
-                            <p class="text-black text-sm mb-4 h-16 overflow-hidden">
-                                Le cycle intensif de formation à l'éducation civique, mené par FIPS, a non seulement
-                                renforcé
-                                l'engagement parental, mais a aussi créé un front commun dans le village de Pobè pour lutter
-                                contre l'abandon et l'absentéisme...
-                            </p>
-                            <div class="flex items-center justify-between">
-                                <p class="text-xs text-gray-500 font-medium pt-2 border-t border-gray-100">
-                                    Publié le 18 Septembre 2024
-                                </p>
-                                <button
-                                    class="bg-lime-700 rounded text-white text-xs px-2 transition duration-300 font-lora hover:bg-lime-800 hover:scale-105 transform block mt-3">
-                                    <a href="detail-actualite.html">Lire la suite</a>
-                                </button>
-                            </div>
+        <div class="w-full lg:w-8/12 lg:-ml-20 relative">
+          <div class="relative p-8 md:p-16 lg:pl-32 bg-white/90 backdrop-blur-sm shadow-xl rounded-sm overflow-hidden">
 
-                        </div>
-                    </div>
-                    <div class="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm 
-                        transition duration-300 ease-in-out hover:scale-105 relative z-0 hover:z-10
-                        project-card" data-category="santé">
-                        <div class="w-full h-56 bg-gray-200 overflow-hidden">
-                            <img src="src/assets/images/IMG_IPS_09.jpg" alt="Atelier de formation pour parents"
-                                class="w-full h-full object-cover">
-                        </div>
-                        <div class="p-4">
-                            <span
-                                class="inline-block px-3 py-1 text-xs font-semibold tracking-wider text-white bg-[#4B9B00] uppercase mb-3 ">
-                                Santé </span>
-                            <h3
-                                class="text-xl font-bold text-amber-500 mb-2 leading-snug hover:text-[#4B9B00] transition duration-150">
-                                Atelier de formation pour 100 parents à Pobè
-                            </h3>
-                            <p class="text-black text-sm mb-4 h-16 overflow-hidden">
-                                Le cycle intensif de formation à l'éducation civique, mené par FIPS, a non seulement
-                                renforcé
-                                l'engagement parental, mais a aussi créé un front commun dans le village de Pobè pour lutter
-                                contre l'abandon et l'absentéisme...
-                            </p>
-                            <div class="flex items-center justify-between">
-                                <p class="text-xs text-gray-500 font-medium pt-2 border-t border-gray-100">
-                                    Publié le 18 Septembre 2024
-                                </p>
-                                <button
-                                    class="bg-lime-700 rounded text-white text-xs px-2 transition duration-300 font-lora hover:bg-lime-800 hover:scale-105 transform block mt-3">
-                                    <a href="detail-actualite.html">Lire la suite</a>
-                                </button>
-                            </div>
-
-                        </div>
-                    </div>
-
-                </div>
+            <div class="absolute inset-0 z-0">
+              <img src="src/assets/images/img7.jpg" class="w-full h-full object-cover opacity-10" alt="background">
             </div>
-        </section>
 
-        <!-- Témoignages -->
-        <section class="max-w-6xl mx-auto px-6 py-10">
-            <h2 class="text-2xl font-semibold text-center text-gray-900 mb-12">
-                Ils témoignent de l’impact de nos actions
-            </h2>
+            <div class="relative z-10">
+              <h2 class="text-3xl md:text-5xl font-bold text-green-800 leading-tight mb-8">
+                Améliorer la vie des <br class="hidden md:block"> femmes et enfants
+              </h2>
 
-            <div id="carousel" class="relative overflow-hidden">
-                <!-- Slides -->
-                <div id="slides" class="flex transition-transform duration-700 ease-in-out gap-10">
-                    <!-- Témoignage 1 -->
-                    <div class="min-w-full sm:min-w-[50%] lg:min-w-[30%] bg-white rounded-xl shadow-md p-6 text-center">
-                        <h3 class="font-semibold text-gray-900 mb-3">Favoriser le changement</h3>
-                        <p class="text-sm text-gray-600 mb-4">
-                            Leurs collaborations créent un impact durable et changent des vies,
-                            donnant du pouvoir aux communautés.
-                        </p>
-                        <div class="flex items-center justify-center gap-3 mt-4">
-                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="David Lee"
-                                class="w-10 h-10 rounded-full object-cover" />
-                            <div>
-                                <p class="font-semibold text-gray-900">David Lee</p>
-                                <p class="text-sm text-gray-500">Écologiste</p>
-                            </div>
-                        </div>
-                    </div>
+              <p class="text-gray-900 text-lg leading-relaxed mb-10 font-medium">
+                Assovie se consacre à améliorer les conditions de vie des femmes et des enfants,
+                en combattant l'analphabétisme, la traite des enfants, et toutes formes de
+                discrimination et de violence. Nous œuvrons par la sensibilisation de la
+                population adulte aux enjeux d'équité et d'autonomisation des femmes,
+                pour garantir un changement durable.
+              </p>
 
-                    <!-- Témoignage 2 -->
-                    <div class="min-w-full sm:min-w-[50%] lg:min-w-[30%] bg-white rounded-xl shadow-md p-6 text-center">
-                        <h3 class="font-semibold text-gray-900 mb-3">Innover pour l’avenir</h3>
-                        <p class="text-sm text-gray-600 mb-4">
-                            Grâce à IPS, nous avons pu soutenir l’éducation et la santé de centaines d’enfants dans les
-                            zones rurales.
-                        </p>
-                        <div class="flex items-center justify-center gap-3 mt-4">
-                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Fatou Diop"
-                                class="w-10 h-10 rounded-full object-cover" />
-                            <div>
-                                <p class="font-semibold text-gray-900">Fatou Diop</p>
-                                <p class="text-sm text-gray-500">Enseignante</p>
-                            </div>
-                        </div>
-                    </div>
+              <a href="#"
+                class="inline-block bg-green-700 text-white font-bold py-4 px-10 rounded-lg hover:bg-green-800 transition shadow-lg">
+                En savoir plus
+              </a>
+            </div>
+          </div>
+        </div>
 
-                    <!-- Témoignage 3 -->
-                    <div class="min-w-full sm:min-w-[50%] lg:min-w-[30%] bg-white rounded-xl shadow-md p-6 text-center">
-                        <h3 class="font-semibold text-gray-900 mb-3">Donner du sens</h3>
-                        <p class="text-sm text-gray-600 mb-4">
-                            Travailler avec IPS m’a permis de comprendre l’importance du partage et du développement
-                            communautaire.
-                        </p>
-                        <div class="flex items-center justify-center gap-3 mt-4">
-                            <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Jean Kouassi"
-                                class="w-10 h-10 rounded-full object-cover" />
-                            <div>
-                                <p class="font-semibold text-gray-900">Jean Kouassi</p>
-                                <p class="text-sm text-gray-500">Volontaire</p>
-                            </div>
-                        </div>
-                    </div>
+      </div>
+    </div>
+  </section>
 
-                    <!-- Témoignage 3 -->
-                    <div class="min-w-full sm:min-w-[50%] lg:min-w-[33.333%] bg-white rounded-xl shadow-md p-6 text-center">
-                        <h3 class="font-semibold text-gray-900 mb-3">Donner du sens</h3>
-                        <p class="text-sm text-gray-600 mb-4">
-                            Travailler avec IPS m’a permis de comprendre l’importance du partage et du développement
-                            communautaire.
-                        </p>
-                        <div class="flex items-center justify-center gap-3 mt-4">
-                            <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Jean Kouassi"
-                                class="w-10 h-10 rounded-full object-cover" />
-                            <div>
-                                <p class="font-semibold text-gray-900">Jean Kouassi</p>
-                                <p class="text-sm text-gray-500">Volontaire</p>
-                            </div>
-                        </div>
-                    </div>
+  <section class="max-w-6xl mx-auto my-12 md:my-20 px-4">
+    <section class="relative py-16 md:py-24 overflow-hidden rounded-2xl shadow-sm">
+      <div class="absolute inset-0 z-0">
+        <img src="src/assets/images/img8.jpg" alt="Fond Sèna" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-white/90 backdrop-blur-[2px]"></div>
+      </div>
+
+      <div class="relative z-10 max-w-3xl mx-auto px-6 md:px-12">
+        <div class="text-center mb-10">
+          <h2 class="text-3xl md:text-5xl font-bold text-[#166534] mb-4">
+            Histoire de Sèna
+          </h2>
+          <div class="w-20 h-1 bg-[#1E293B] mx-auto opacity-80"></div>
+        </div>
+
+        <div class="text-[#1E293B] space-y-6 text-base md:text-lg leading-relaxed text-justify">
+          <p>
+            <strong class="text-black">Sèna</strong> est une jeune adolescente de 17 ans, orpheline de mère, elle est
+            issue d'une famille monogame, analphabète, musulmane non pratiquante avec un niveau de précarité très élevé
+            (à peine un repas par jour). Son père est gardien de nuit dans une école de la place où il fait le
+            garde-vélo le jour. Sèna est la troisième d'une fratrie de quatre membres dont aucun n'a atteint le CM2.
+          </p>
+
+          <p>
+            Bien que née à Cotonou, elle n'avait pas d'acte de naissance et n'avait pas été scolarisée jusqu'à l'âge de
+            10 ans, où elle fit la connaissance du Programme d'Apprentissage du Français Fondamental (PAFF) d'Assovie de
+            2012 – 2013 et en 2014, elle fut orientée grâce à sa détermination et son engagement, au Programme de Cours
+            Accéléré (PCA).
+          </p>
+
+          <p>
+            Très brillante et très assidue, elle n'eut aucune difficulté à obtenir son Certificat d'Etude Primaire (CEP)
+            en trois ans comme le permet le programme et ce en étant toujours première de sa classe. Ainsi, à 14 ans et
+            en 04 ans de scolarisation, Sèna est inscrite en sixième dans un collège d'enseignement général grâce aux
+            alternatives éducatives.
+          </p>
+
+          <p>
+            Présentement, la jeune Sèna est en classe de 4ème avec 15 de moyenne de passage en classe supérieure. En
+            plus de ses talents artistiques (danse, chant et théâtre scolaire), Sèna est une jeune fille pour qui
+            l'avenir est prometteur si elle continue d'obtenir de l'aide.
+          </p>
+
+          <p class="font-medium italic text-center md:text-left border-l-4 border-green-700 pl-4">
+            Obtenir son Baccalauréat, poursuivre les études et devenir enseignante sont les nobles rêves de Sèna.
+          </p>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <section class="py-16 md:py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4">
+
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-5xl font-bold text-green-700 mb-4">
+          Quelques campagnes que nous avons organisé(e)s
+        </h2>
+        <div class="w-24 h-1 bg-blue-900 mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div
+          class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 flex flex-col group">
+          <div class="h-64 overflow-hidden">
+            <img src="src/assets/images/img9.jpg" alt="Remise de kit Porto-Novo"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-8 flex-grow">
+            <span
+              class="inline-block px-4 py-1 rounded-full border border-green-600 text-green-600 text-xs font-bold uppercase tracking-wider mb-6 group-hover:text-green-700 transition-colors duration-300">
+              Campagne
+            </span>
+            <h3
+              class="text-xl font-bold text-blue-950 leading-snug group-hover:text-green-600 transition-colors duration-300">
+              Remise de kit scolaire aux enfants de l’ONG Assovie à Porto-Novo dans le compte de la rentrée académique
+              2024/2025
+            </h3>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 flex flex-col group">
+          <div class="h-64 overflow-hidden">
+            <img src="src/assets/images/img10.png" alt="Remise de kit Agla"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-8 flex-grow">
+            <span
+              class="inline-block px-4 py-1 rounded-full border border-green-600 text-green-600 text-xs font-bold uppercase tracking-wider mb-6 group-hover:text-green-700 transition-colors duration-300">
+              Campagne
+            </span>
+            <h3
+              class="text-xl font-bold text-blue-950 leading-snug group-hover:text-green-600 transition-colors duration-300">
+              Remise de kit scolaire aux enfants de l’ONG Assovie à Agla dans le compte de la rentrée académique
+              2024/2025
+            </h3>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 flex flex-col group">
+          <div class="h-64 overflow-hidden">
+            <img src="src/assets/images/img11.jpg" alt="Rencontre Solidarité"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-8 flex-grow">
+            <span
+              class="inline-block px-4 py-1 rounded-full border border-green-600 text-green-600 text-xs font-bold uppercase tracking-wider mb-6 group-hover:text-green-700 transition-colors duration-300">
+              Campagne
+            </span>
+            <h3
+              class="text-xl font-bold text-blue-950 leading-snug group-hover:text-green-600 transition-colors duration-300">
+              Rencontre de Solidarité Éducative : Dialogue avec les Parents d’Élèves pour une Éducation de Qualité
+            </h3>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-16">
+        <a href="campagnes.html"
+          class="inline-block bg-green-700 text-white font-bold py-4 px-12 rounded-xl hover:bg-green-800 transition-colors shadow-lg active:scale-95">
+          Voir plus
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="relative py-24 md:py-32 bg-gray-900 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img src="src/assets/images/img4.jpg" class="w-full h-full object-cover scale-110" alt="Fond">
+      <div class="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black/80"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-6">
+      <div
+        class="text-center mb-20 opacity-0 transform translate-y-10 transition-all duration-1000 ease-out section-header">
+        <h2
+          class="text-4xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-green-600 mb-6 uppercase tracking-tighter">
+          Quelques chiffres
+        </h2>
+        <div class="h-1.5 w-24 bg-green-500 mx-auto rounded-full mb-6"></div>
+        <p class="text-white text-xl md:text-2xl font-light tracking-wide max-w-2xl mx-auto opacity-80">
+          L'impact concret de nos actions sur le terrain.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+        <div
+          class="stat-card group relative bg-white/5 backdrop-blur-md border border-white/10 p-10 rounded-3xl transition-all duration-500 hover:bg-white/10 hover:border-green-500/50 hover:-translate-y-4">
+          <div
+            class="absolute -top-10 left-1/2 -translate-x-1/2 w-20 h-20 bg-green-500 rounded-2xl flex items-center justify-center shadow-2xl group-hover:rotate-12 transition-transform duration-500">
+            <img src="src/assets/images/kits.png" class="w-12 h-12 object-contain brightness-0 invert" alt="Kits">
+          </div>
+          <div class="mt-8 text-center">
+            <div class="flex items-center justify-center text-5xl font-black text-white mb-2">
+              <span class="count" data-target="1500">0</span>
+              <span class="text-green-500 ml-1">+</span>
+            </div>
+            <p class="text-gray-400 uppercase text-xs font-bold tracking-[0.2em]">Kits distribués</p>
+          </div>
+        </div>
+
+        <div
+          class="stat-card group relative bg-white/5 backdrop-blur-md border border-white/10 p-10 rounded-3xl transition-all duration-500 hover:bg-white/10 hover:border-green-500/50 hover:-translate-y-4 delay-100">
+          <div
+            class="absolute -top-10 left-1/2 -translate-x-1/2 w-20 h-20 bg-white rounded-2xl flex items-center justify-center shadow-2xl group-hover:-rotate-12 transition-transform duration-500">
+            <img src="src/assets/images/recolte.png" class="w-12 h-12 object-contain" alt="Récolte">
+          </div>
+          <div class="mt-8 text-center">
+            <div class="flex items-center justify-center text-5xl font-black text-white mb-2">
+              <span class="count" data-target="150">0</span>
+              <span class="text-green-500 ml-1">M+</span>
+            </div>
+            <p class="text-gray-400 uppercase text-xs font-bold tracking-[0.2em]">Fonds Récoltés</p>
+          </div>
+        </div>
+
+        <div
+          class="stat-card group relative bg-white/5 backdrop-blur-md border border-white/10 p-10 rounded-3xl transition-all duration-500 hover:bg-white/10 hover:border-green-500/50 hover:-translate-y-4 delay-200">
+          <div
+            class="absolute -top-10 left-1/2 -translate-x-1/2 w-20 h-20 bg-green-500 rounded-2xl flex items-center justify-center shadow-2xl group-hover:rotate-12 transition-transform duration-500">
+            <img src="src/assets/images/campagne.png" class="w-12 h-12 object-contain brightness-0 invert"
+              alt="Campagnes">
+          </div>
+          <div class="mt-8 text-center">
+            <div class="flex items-center justify-center text-5xl font-black text-white mb-2">
+              <span class="count" data-target="113">0</span>
+            </div>
+            <p class="text-gray-400 uppercase text-xs font-bold tracking-[0.2em]">Campagnes menées</p>
+          </div>
+        </div>
+
+        <div
+          class="stat-card group relative bg-white/5 backdrop-blur-md border border-white/10 p-10 rounded-3xl transition-all duration-500 hover:bg-white/10 hover:border-green-500/50 hover:-translate-y-4 delay-300">
+          <div
+            class="absolute -top-10 left-1/2 -translate-x-1/2 w-20 h-20 bg-white rounded-2xl flex items-center justify-center shadow-2xl group-hover:-rotate-12 transition-transform duration-500">
+            <img src="src/assets/images/enfant.png" class="w-12 h-12 object-contain" alt="Enfants">
+          </div>
+          <div class="mt-8 text-center">
+            <div class="flex items-center justify-center text-5xl font-black text-white mb-2">
+              <span class="count" data-target="10000">0</span>
+              <span class="text-green-500 ml-1">+</span>
+            </div>
+            <p class="text-gray-400 uppercase text-xs font-bold tracking-[0.2em]">Enfants impactés</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="py-4 md:py-6 bg-[#F3F4F6] relative">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      <div class="flex flex-col lg:flex-row gap-12 lg:items-start">
+
+        <div class="w-full lg:w-1/2">
+          <h2 class="text-4xl md:text-6xl mt-10 font-bold text-[#166534] mb-6">
+            Nous soutenir
+          </h2>
+          <h3 class="text-2xl md:text-3xl font-bold text-[#0A1A43] mb-8 leading-tight">
+            Donner un coup de main à un peuple dans le besoin.
+          </h3>
+
+          <div class="space-y-6 text-lg text-gray-700">
+            <p class="font-medium">Vous avez des préoccupations ?</p>
+            <p>Contactez-nous via le formulaire ou</p>
+            <p class="flex items-center gap-3 font-bold text-[#0A1A43]">
+              Appelez-nous au :
+              <a href="tel:+2290165006505" class="text-[#166534] hover:underline">+229 01 65 05 00 95</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="w-full mt-25 lg:w-1/2 relative z-20">
+          <div
+            class="bg-white p-8 md:p-10 rounded-[2.5rem] shadow-[0_20px_50px_rgba(0,0,0,0.1)] border border-gray-100 lg:-mb-32">
+            <form id="whatsappForm" class="space-y-6">
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-2">
+                  <label class="block text-[#0A1A43] font-bold text-sm">Nom</label>
+                  <input type="text" id="nom" placeholder="DAMI" required
+                    class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#166534] focus:ring-1 focus:ring-[#166534] outline-none transition-all placeholder:text-gray-300">
                 </div>
+                <div class="space-y-2">
+                  <label class="block text-[#0A1A43] font-bold text-sm">Prénom</label>
+                  <input type="text" id="prenom" placeholder="Jacques" required
+                    class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#166534] focus:ring-1 focus:ring-[#166534] outline-none transition-all placeholder:text-gray-300">
+                </div>
+              </div>
 
-                <!-- Boutons navigation -->
-                <button id="prev" aria-label="Slide précédent"
-                    class="absolute left-0 top-1/2 -translate-y-1/2 bg-white p-2 rounded-full shadow hover:bg-green-600 hover:text-white transition">
-                    ‹
+              <div class="space-y-2">
+                <label class="block text-[#0A1A43] font-bold text-sm">Email</label>
+                <input type="email" id="email" placeholder="jacquesdami@gmail.com" required
+                  class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#166534] focus:ring-1 focus:ring-[#166534] outline-none transition-all placeholder:text-gray-300">
+              </div>
+
+              <div class="space-y-2">
+                <label class="block text-[#0A1A43] font-bold text-sm">Objet</label>
+                <input type="text" id="objet" placeholder="Objet de votre message" required
+                  class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#166534] focus:ring-1 focus:ring-[#166534] outline-none transition-all placeholder:text-gray-300">
+              </div>
+
+              <div class="space-y-2">
+                <label class="block text-[#0A1A43] font-bold text-sm">Message</label>
+                <textarea id="message" rows="4" required
+                  class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#166534] focus:ring-1 focus:ring-[#166534] outline-none transition-all resize-none"></textarea>
+              </div>
+
+              <div class="text-center pt-4">
+                <button type="submit"
+                  class="w-full md:w-auto bg-[#166534] text-white font-bold py-4 px-16 rounded-xl hover:bg-[#114d27] transform active:scale-95 transition-all shadow-lg">
+                  Soumettre
                 </button>
-                <button id="next" aria-label="Slide suivant"
-                    class="absolute right-0 top-1/2 -translate-y-1/2 bg-white p-2 rounded-full shadow hover:bg-green-600 hover:text-white transition">
-                    ›
-                </button>
+              </div>
 
-                <!-- Indicateurs -->
-                <div class="flex justify-center gap-2 mt-6">
-                    <button class="dot w-3 h-3 rounded-full bg-green-600"></button>
-                    <button class="dot w-3 h-3 rounded-full bg-gray-300"></button>
-                    <button class="dot w-3 h-3 rounded-full bg-gray-300"></button>
-                </div>
-            </div>
-        </section>
-
-        <!-- Bloc d’appel à l’action -->
-        <section class="relative">
-            <div class="absolute inset-0">
-                <img src="src/assets/images/IMG_IPS_14.jpeg" alt="Enfants lisant" class="w-full h-full object-cover">
-                <div class="absolute inset-0 bg-black/50"></div>
-            </div>
-            <div class="relative max-w-4xl mx-auto px-6 py-24 text-center text-white">
-                <h2 class="text-2xl md:text-3xl font-semibold mb-6">
-                    Ensemble, agissons pour l’équité, l’éducation et l’autonomisation à Pobè et Kétou.
-                </h2>
-                <div class="flex flex-wrap justify-center gap-4">
-                    <a href="faire-un-don.html"
-                        class="bg-green-600 hover:bg-green-700 px-6 py-3 rounded-md text-white font-medium transition">
-                        FAIRE UN DON
-                    </a>
-                    <a href="form-bene-volon.html"
-                        class="bg-transparent border border-green-500 hover:bg-green-700 hover:text-white px-6 py-3 rounded-md font-medium transition">
-                        DEVENIR BÉNÉVOLE
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Partenaires -->
-        <section class="max-w-6xl mx-auto px-6 py-16 text-center">
-            <h2 class="text-2xl font-semibold text-gray-900 mb-10">Nos partenaires</h2>
-            <div class="flex flex-wrap justify-center items-center gap-10">
-                <img src="src/assets/images/IMG-IPS-p1.png" alt="UNICEF" class="h-30 object-contain">
-                <img src="src/assets/images/IMG-IPS-p2.png" alt="Croix-Rouge" class="h-30 object-contain">
-                <img src="src/assets/images/IMG-IPS-p3.png" alt="Oxfam" class="h-30 object-contain">
-                <img src="src/assets/images/IMG-IPS-p1.png" alt="Croix-Rouge" class="h-30 object-contain">
-                <img src="src/assets/images/IMG-IPS-p2.png" alt="UNICEF" class="h-30 object-contain">
-            </div>
-        </section>
-
-    </main>
-
-    <!--Footer-->
-    <footer class="bg-lime-100  text-black">
-        <div class="max-w-7xl bg-gray-80 mx-auto px-4 sm:px-6 lg:px-8 py-16">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 text-gray-800">
-                <div class="space-y-4">
-                    <img src="src/assets/images/logo.png" alt="Logo IPS" class="h-20">
-                    <p class="text-sm leading-relaxed text-black">
-                        Œuvrer pour le progrès social à travers l'engagement et la solidarité.
-                    </p>
-                    <div class="pt-2">
-                        <p class="text-xl font-serif text-black mb-4 border-b border-black w-fit pb-1">Suivez-nous sur
-                        </p>
-                        <div class="flex space-x-3">
-                            <!--Facebook-->
-                            <a href="#"
-                                class="w-10 h-10 p-1 rounded-full  border-current bg-white hover:bg-gray-100 transition duration-150"
-                                style="border-color: #4B9B00;">
-                                <svg class="w-full h-full" fill="none" stroke="#4B9B00" viewBox="0 0 24 24"
-                                    xmlns="http://www.w3.org/2000/svg">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                        d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
-                                </svg>
-                            </a>
-                            <!--TikTok-->
-                            <a href="#" class="w-10 h-10 rounded-full  border-current bg-white hover:bg-gray-100 transition duration-150 text-[#4B9B00] 
-                                flex items-center justify-center" style="border-color: #4B9B00;">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-6 h-6">
-                                    <path fill="currentColor"
-                                        d="M448.5 209.9c-44 .1-87-13.6-122.8-39.2l0 178.7c0 33.1-10.1 65.4-29 92.6s-45.6 48-76.6 59.6-64.8 13.5-96.9 5.3-60.9-25.9-82.7-50.8-35.3-56-39-88.9 2.9-66.1 18.6-95.2 40-52.7 69.6-67.7 62.9-20.5 95.7-16l0 89.9c-15-4.7-31.1-4.6-46 .4s-27.9 14.6-37 27.3-14 28.1-13.9 43.9 5.2 31 14.5 43.7 22.4 22.1 37.4 26.9 31.1 4.8 46-.1 28-14.4 37.2-27.1 14.2-28.1 14.2-43.8l0-349.4 88 0c-.1 7.4 .6 14.9 1.9 22.2 3.1 16.3 9.4 31.9 18.7 45.7s21.3 25.6 35.2 34.6c19.9 13.1 43.2 20.1 67 20.1l0 87.4z" />
-                                </svg>
-                            </a>
-                            <!--Instagram-->
-                            <a href="#"
-                                class="w-10 h-10 rounded-full  border-current bg-white hover:bg-gray-100 transition duration-150 text-[#4B9B00] flex items-center justify-center">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" class="lucide lucide-instagram-icon lucide-instagram">
-                                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <h3 class="font-bold uppercase mb-4 text-black border-b border-black w-fit pb-1">Liens utiles
-                    </h3>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="index.html"
-                                class="text-black hover:text-[#4B9B00] transition duration-150">Accueil</a>
-                        </li>
-                        <li><a href="a-propos.html" class="text-black hover:text-[#4B9B00] transition duration-150">À
-                                propos</a>
-                        </li>
-                        <li><a href="nos-projets.html"
-                                class="text-black hover:text-[#4B9B00] transition duration-150">Nos
-                                projets</a></li>
-                        <li><a href="blog.html" class="text-black hover:text-[#4B9B00] transition duration-150">Blog</a>
-                        </li>
-                        <li><a href="contact.html"
-                                class="text-black hover:text-[#4B9B00] transition duration-150">Contacts</a>
-                        </li>
-                    </ul>
-                </div>
-                <div>
-                    <h3 class="font-bold uppercase mb-4 text-black border-b border-black w-fit pb-1">Coordonnées
-                    </h3>
-                    <ul class="space-y-4 text-sm">
-                        <li class="flex items-start">
-                            <svg class="w-5 h-5 mr-3 flex-shrink-0 text-black mt-1" fill="none" stroke="currentColor"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z">
-                                </path>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                            </svg>
-                            <p class="text-black hover:text-[#4B9B00]">Cotonou, Quartier Fifatin, derrière la Maison du
-                                Peuple d’Akpakpa
-                            </p>
-                        </li>
-                        <li class="flex items-center">
-                            <svg class="w-5 h-5 mr-3 flex-shrink-0 text-black" fill="none" stroke="currentColor"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
-                                </path>
-                            </svg>
-                            <div class="text-black hover:text-[#4B9B00]">
-                                <p>(+229) 01 97 57 1703</p>
-                                <p>(+229) 01 97 68 1885</p>
-                            </div>
-                        </li>
-                        <li class="flex items-center">
-                            <svg class="w-5 h-5 mr-3 flex-shrink-0 text-black" fill="none" stroke="currentColor"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                            <p class="text-black hover:text-[#4B9B00]">sprogresswatch@gmail.com</p>
-                        </li>
-                    </ul>
-                </div>
-                <div>
-                    <h3 class="font-bold uppercase mb-4 text-black border-b border-black w-fit pb-1">Newsletter
-                    </h3>
-                    <p class="text-sm text-black mb-4">
-                        Abonnez-vous à notre newsletter pour suivre nos actions et projets.
-                    </p>
-                    <div class="relative flex">
-                        <input type="email" placeholder="Votre adresse"
-                            class="w-full p-3 pr-12 text-sm border text-black rounded-lg focus:ring-[#4B9B00] focus:border-[#4B9B00]" />
-                        <button type="submit"
-                            class="absolute right-0 top-0 h-full px-3 text-white bg-[#4B9B00] rounded-r-lg hover:bg-green-700 transition duration-150">
-                            <svg class="w-5 h-5 transform rotate-45" fill="none" stroke="currentColor"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
-                            </svg>
-                        </button>
-                    </div>
-                </div>
-            </div>
+            </form>
+          </div>
         </div>
-        <div class="text-center py-4 text-sm  bg-lime-100 border-[#4B9B00] border-t text-black">
-            &copy; 2025 Institut pour le Progrès Social - Tous droits réservés <a href="mention-legales.html">Mentions légales</a> | <a href="politi-de-confi.html">Politique de confidentialité</a> 
-        </div>
-    </footer>
 
-    <!-- JavaScript -->
-    <script src="src/scripts/script-nav.js"></script>
-    <script src="src/scripts/script-temoignage.js"></script>
+      </div>
+    </div>
+  </section>
+
+  <div class="h-32 md:h-40 bg-white"></div>
+
+
+  <section class="py-20 bg-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="flex flex-col md:flex-row items-center justify-between mb-16 gap-6">
+        <div class="text-center md:text-left">
+          <h2 class="text-4xl md:text-5xl font-black text-[#166534] tracking-tight">
+            Nos partenaires
+          </h2>
+          <div class="h-1.5 w-20 bg-[#0A1A43] mt-2 rounded-full mx-auto md:mx-0"></div>
+        </div>
+        <p class="text-gray-500 font-medium max-w-xs text-center md:text-right">
+          Ils nous font confiance et soutiennent nos actions au quotidien.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-12 md:gap-24">
+
+        <div class="group relative">
+          <img src="src/assets/images/logo1.png" alt="Partner 1"
+            class="w-32 md:w-44 h-auto object-contain transition-all duration-500 filter grayscale opacity-50 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110">
+          <div class="absolute inset-0  blur-2xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+          </div>
+        </div>
+
+        <div class="group relative">
+          <img src="src/assets/images/logo2.png" alt="Partner 2"
+            class="w-32 md:w-44 h-auto object-contain transition-all duration-500 filter grayscale opacity-50 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110">
+          <div class="absolute inset-0  blur-2xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+          </div>
+        </div>
+
+        <div class="group relative">
+          <img src="src/assets/images/logo3.png" alt="Partner 3"
+            class="w-24 md:w-32 h-auto object-contain transition-all duration-500 filter grayscale opacity-50 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110">
+          <div class="absolute inset-0  blur-2xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+          </div>
+        </div>
+
+        <div class="group relative">
+          <img src="src/assets/images/logo4.png" alt="Partner 4"
+            class="w-44 md:w-60 h-auto object-contain transition-all duration-500 filter grayscale opacity-50 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110">
+          <div class="absolute inset-0  blur-2xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <footer class="bg-[#0A1A43] text-white pt-20 pb-8">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+
+        <div class="space-y-6">
+          <a href="/" class="inline-block transition-transform hover:scale-105 duration-300">
+            <img src="src/assets/images/logo.png" alt="Assovie" class="h-24 w-auto object-contain">
+          </a>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Assovie se consacre à améliorer les conditions de vie des femmes et des enfants en combattant
+            l'analphabétisme et la précarité.
+          </p>
+          <div class="flex gap-4">
+            <a href="#"
+              class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#166534] transition-colors">
+              <i class="ph ph-facebook-logo"></i>
+            </a>
+            <a href="#"
+              class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#166534] transition-colors">
+              <i class="ph ph-instagram-logo"></i>
+            </a>
+            <a href="#"
+              class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#166534] transition-colors">
+              <i class="ph ph-twitter-logo"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-bold mb-6 border-l-4 border-[#166534] pl-3">Liens rapides</h4>
+          <ul class="space-y-4 text-gray-400">
+            <li><a href="index.html" class="hover:text-white hover:pl-2 transition-all">Accueil</a></li>
+            <li><a href="a-propos.html" class="hover:text-white hover:pl-2 transition-all">À propos</a></li>
+            <li><a href="campagnes.html" class="hover:text-white hover:pl-2 transition-all">Campagnes</a>
+            </li>
+            <li><a href="evenements.html" class="hover:text-white hover:pl-2 transition-all">Annonces</a>
+            </li>
+            <li><a href="annonces.html" class="hover:text-white hover:pl-2 transition-all">Annonces</a>
+            </li>
+            <li><a href="contact.html" class="hover:text-white hover:pl-2 transition-all">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-bold mb-6 border-l-4 border-[#166534] pl-3">Adresse</h4>
+          <ul class="space-y-4 text-gray-400">
+            <li class="flex items-start gap-3">
+              <span class="text-[#fff]"><i class="ph ph-map-pin"></i></span>
+              <span>Quartier Minonkpo, Wologuèdè, Carré 1110, maison feu Edouard ZODÉHOUGAN</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="text-[#fff]"><i class="ph ph-envelope"></i></span>
+              <a href="mailto:contact@assovie.org" class="hover:text-white">contact@assovie.org</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="text-[#fff]"><i class="ph ph-phone"></i></span>
+              <a href="tel:+22965050095" class="hover:text-white">+229 65 05 00 95</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-bold mb-6 border-l-4 border-[#166534] pl-3">Newsletter</h4>
+          <p class="text-gray-400 text-sm mb-6">Inscrivez-vous pour recevoir nos dernières actualités.</p>
+          <form class="space-y-3">
+            <input type="text" placeholder="Nom complet"
+              class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#166534]">
+            <input type="email" placeholder="Votre Email"
+              class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#166534]">
+            <button
+              class="w-full bg-[#166534] hover:bg-[#14532d] text-white font-bold py-3 rounded-lg transition-colors">
+              S'abonner
+            </button>
+          </form>
+        </div>
+
+
+      </div>
+
+      <div class="pt-8 border-t border-white/5 text-center text-gray-500 text-sm">
+        <p>Copyright © 2024 assovie.org - Tous droits réservés</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <script src="src/scripts/script-index.js"></script>
+
+
+
 
 </body>
 
